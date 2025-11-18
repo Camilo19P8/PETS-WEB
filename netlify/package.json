@@ -1,0 +1,13 @@
+{
+  "name": "pets-netlify-functions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "echo \"No build step required for Netlify functions\""
+  },
+  "dependencies": {
+    "firebase-admin": "^12.1.1",
+    "speakeasy": "^2.0.0"
+  }
+}
